@@ -18,6 +18,7 @@ Before diving in, it helps to know what you're building:
 
 - **A Technocore identity** — a fresh Ed25519 keypair, separate from any crypto wallet you already own. This is *not* your wallet.
 - **A public identifier** that looks like `did:key:z6Mk...` — safe to post anywhere.
+- **Here's mine - did:key:z6MknkTKkVx83NfmDcjguR161JYjkfNvirWWWDkGKUWdPcdq
 - **A private key file** named `identity.pem`, plus a passphrase you set yourself — these two things must never leave your computer.
 
 One more thing worth knowing up front: once your identity is created, you shouldn't recreate it. Set it up once, then reuse it going forward.
